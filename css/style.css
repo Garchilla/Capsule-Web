@@ -1,0 +1,135 @@
+/* Style global */
+body {
+  font-family: Arial, sans-serif; /* Police d'écriture */
+  background: rgb(255, 255, 255); /* Couleur du fond */
+  color: rgb(0, 0, 0); /* Couleur du texte */
+  margin: 0; /* Espace extérieur */
+  padding: 0; /*Espace intérieur */
+}
+
+/* Couleur du lien */
+a { 
+    color:rgb(255, 255, 255); 
+}
+
+h1{
+    color:rgb(161, 27, 27);
+    text-align: center;
+}
+
+p{
+    margin-bottom: 2rem; /*On ajoute un espace en bas de chaque paragraphe */
+    color:magenta;
+}
+
+img {
+    width: 700px;
+    border: 2px solid rgb(255, 255, 255); /* Taille; Type; couleur de la bordure */
+}
+
+#unique {
+    color: rgb(0, 0, 0);
+}
+
+.exemple {
+    color:rgb(6, 6, 6);
+}
+
+.box {
+    background:rgb(255, 255, 255);
+    padding: 20px;
+    border: 10px solid #34d399;
+    margin: 20px;
+}
+
+.grid {
+    display: grid; /* Type voulu */
+    grid-template-columns: 1fr 4fr; /* Séparation en 2 colonnes de taille 1fr et 4fr */
+    grid-template-rows: auto 1fr auto; /* Séparation en 3 lignes de taille auto, 1fr et auto */
+    grid-template-areas: /* Définition des zones */
+        "header header"
+        "aside  main"
+        "footer footer";
+    gap: 10px; /* Espace entre chaque case de la Grid */
+}
+
+.zone {
+    background:rgb(255, 255, 255);
+    padding: 10px;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.grid {
+    display: grid; /* Type voulu */
+    grid-template-columns: 1fr 4fr; /* Séparation en 2 colonnes de taille 1fr et 4fr */
+    grid-template-rows: auto 1fr auto; /* Séparation en 3 lignes de taille auto, 1fr et auto */
+    grid-template-areas: /* Définition des zones */
+        "header header"
+        "aside  main"
+        "footer footer";
+    gap: 10px; /* Espace entre chaque case de la Grid */
+}
+
+.zone {
+    background:rgb(255, 255, 255);
+    padding: 10px;
+    border: 1px solid rgb(3, 3, 3);
+}
+
+/* Association des balises aux zones nommées précédemment */
+.grid header {
+    grid-area: header;
+}
+
+.grid aside {
+    grid-area: aside;
+}
+
+.grid main {
+    grid-area: main;
+}
+
+.grid footer {
+    grid-area: footer;
+}
+
+/* Style global de cette partie */
+.pos {
+  background: #111827;
+  color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  border: 1px solid #374151;
+}
+
+/* Static = par défaut */
+.pos-static { position: static; }
+
+/* Relative */
+.pos-relative {
+  position: relative;
+  top: 0px; /* Déplacement de 5px vers le bas */
+  left: 0px; /* Déplacement de 5px vers la droite */
+}
+
+/* Absolute */
+.wrapper { /* Boite parent */
+  position: relative;
+  height: 80px;
+  border: 1px dashed rgb(255, 255, 255);
+}
+.pos-absolute { /* Element concerné */
+  position: absolute;
+  top: 10px; /* Placement à 10px du haut */
+  right: 10px; /* Placement à 10px de la droite */
+  background:rgb(255, 255, 255);
+}
+
+/* Fixed */
+.pos-fixed {
+  position: fixed;
+  bottom: 10px; /* Placement en bas de l'écran */
+  right: 10px; /* Placement à droite de l'écran */
+  background:rgb(255, 255, 255);
+}
